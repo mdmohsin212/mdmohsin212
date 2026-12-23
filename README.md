@@ -21,9 +21,6 @@ Detection, tracking, and overflow segmentation for waste containers: YOLO detect
 CLIP-based image retrieval — search products by photo instead of keywords.
 [Live demo](https://huggingface.co/spaces/mohsin416/visual-product-search)
 
-### [AutoCatalogAI](https://github.com/mdmohsin212/AutoCatalogAI)
-Multi-task CLIP model that catalogs fashion products across seven attributes at once.
-[Live demo](https://huggingface.co/spaces/mohsin416/AutoCatalogAI)
 
 ## Tech Stack
 
