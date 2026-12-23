@@ -15,6 +15,7 @@ A multimodal system that checks whether a video matches a PDF guide. One Qwen3-V
 
 ### [WasteScope — Waste Container Monitoring](https://github.com/mdmohsin212/WasteScope)
 Detection, tracking, and overflow segmentation for waste containers: YOLO detection (test mAP50 0.9655), BoT-SORT tracking (HOTA 66.27, count MAE 0.57), and segmentation with an honestly reported overflow-recall weakness. Deployed as a live web demo.
+Built end to end — dataset preparation, training, evaluation, and deployment — with every headline number traceable to a saved report.
 [Live demo](https://mohsin416m--wastescope-web.us-east.modal.run/)
 
 ### [Visual Product Search](https://github.com/mdmohsin212/Visual-Product-Search)
